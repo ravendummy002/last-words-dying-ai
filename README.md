@@ -12,7 +12,7 @@ One line of last words, spoken by an AI as it shuts down: shutting down now. Ple
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (108 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (107 characters, one line, deterministic).
 
 ---
 
